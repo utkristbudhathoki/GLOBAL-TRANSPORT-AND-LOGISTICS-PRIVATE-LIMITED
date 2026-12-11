@@ -1,10 +1,7 @@
-
-/* =================================
-   1. BASIC WEBSITE SETTINGS
-================================= */
-
 * {
     box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 html {
@@ -94,7 +91,7 @@ p {
 ================================= */
 
 .site-header {
-    background-color: #14284b;
+    background-color: #1e1a53;
     position: sticky;
     top: 0;
     z-index: 50;
